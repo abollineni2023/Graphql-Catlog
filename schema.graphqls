@@ -1,0 +1,4 @@
+
+type Product { id: ID, name: String, category: String, price: Float }
+type Query { products: [Product], productsByCategory(category: String!): [Product] }
+type Mutation { addProduct(name: String!, category: String!, price: Float!): Product }
